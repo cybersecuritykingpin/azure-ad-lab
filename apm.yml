@@ -1,0 +1,15 @@
+name: azure-ad-lab
+version: 1.0.0
+description: APM project for azure-ad-lab
+author: cybersecuritykingpin
+# Which agent platforms to deploy to.
+# Resolution order: --target flag > this field > auto-detect from filesystem.
+# Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, kiro, opencode, windsurf
+targets:
+  - claude
+dependencies:
+  apm:
+    - microsoft/azure-skills
+  mcp: []
+includes: auto
+scripts: {}
